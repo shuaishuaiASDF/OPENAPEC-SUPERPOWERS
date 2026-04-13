@@ -1,0 +1,2 @@
+# OPENAPEC-SUPERPOWERS
+通过openspec和superpowers进行SDD和TDD结合
